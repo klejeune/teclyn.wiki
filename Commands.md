@@ -5,7 +5,8 @@ A command is a class containing:
 * parameter and context checks
 * an action to execute
 
-`        private class DummyCommand : ICommand<string>
+`
+        private class DummyCommand : ICommand<string>
         {
             public static string FirstErrorMessage => "The first parameter must not be empty";
 
@@ -29,4 +30,5 @@ A command is a class containing:
             }
 
             public string Result { get; private set; }
-        }`
+        }
+`
