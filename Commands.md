@@ -6,6 +6,7 @@ A command is a class containing:
 * an action to execute
 
 Example:
+
         private class DummyCommand : ICommand<string>
         {
             public static string FirstErrorMessage => "The first parameter must not be empty";
