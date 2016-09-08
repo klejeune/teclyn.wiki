@@ -33,5 +33,5 @@ Example:
 # Usage
 Aggregates can be used in three main contexts:
 * They can be accessed by ID, in order to have access to their data
-* They can be queried through a [[Repository|Repositoryies]]
+* They can be queried through a [[Repository|Repositories]]
 * They can be modified by raising an associated event.
